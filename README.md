@@ -1,1 +1,1 @@
-# Samajna56-lang.github.io
+# samajna56-lang.github.io
